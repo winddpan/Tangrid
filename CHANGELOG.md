@@ -1,3 +1,11 @@
+### v1.9.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 18, 2026</span></small>
+- Snap mode now supports grouping multiple windows into a tab
+- Added support for macOS 27.3
+- Improved window border performance. Window borders can now remain visible
+- The window switcher now lets you preview the selected window in real time
+- Improved overall app performance
+- Fixed a number of known issues
+
 ### v1.8.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">November 30, 2026</span></small>
 - Fixed an issue where Desktop Switcher sometimes failed to show previews
 - AutoFlow mode now supports inserting a window between two existing windows

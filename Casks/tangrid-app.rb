@@ -1,8 +1,8 @@
 cask "tangrid-app" do
-  version "1.8.0"
-  sha256 "f70a6a5299b0403ef5b82961ef8db9a735525870eb29b4457462b4bcfb4d86f0"
+  version "1.9.0"
+  sha256 "62ccfeac2f235c1def200619987e88ccb04c88a027dd4dee9f6adcad0d98ebf0"
 
-  url "https://github.com/winddpan/Tangrid/releases/download/1.8.0/tangrid-1.8.0.zip"
+  url "https://github.com/winddpan/Tangrid/releases/download/1.9.0/tangrid-1.9.0.zip"
   name "Tangrid"
   desc "Window manager with snapping, tiling, Window Switcher, Dock previews, Workspace"
   homepage "https://github.com/winddpan/Tangrid"

@@ -1,3 +1,11 @@
+### v1.9.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 18, 2026</span></small>
+- Snap模式支持多窗口组成Tab
+- 适配 macOS 27.3
+- 优化了窗口边框的性能，现在可以常驻了
+- 窗口切换器现在可以实时浏览选中窗口了
+- 优化了App整体性能
+- 修复了一系列已知问题
+
 ### v1.8.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">November 30, 2026</span></small>
 - 修复了Desktop Switcher在某些情况下无法预览的问题
 - AutoFlow模式现在支持在两个窗口中间插入窗口
