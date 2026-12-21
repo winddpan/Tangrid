@@ -1,3 +1,9 @@
+### v1.9.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 21, 2026</span></small>
+- 优化Flow模式窗口Resize动画
+- Dock预览新增过渡动效，可在设置里面关闭
+- 优化Snap模式Tab组的窗口移动和调整尺寸的性能
+- 优化原始窗口预览过渡效果
+
 ### v1.9.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 18, 2026</span></small>
 - Snap模式支持多窗口组成Tab
 - 适配 macOS 27.3

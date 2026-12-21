@@ -1,3 +1,9 @@
+### v1.9.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 21, 2026</span></small>
+- Optimize window move and resize performance for Snap assistant tab groups
+- Optimize the window resize animation in Auto Flow mode
+- Added transition effects for Dock previews, can be turned off in settings
+- Optimize the transition effect for the original window preview
+
 ### v1.9.0 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 18, 2026</span></small>
 - Snap mode now supports grouping multiple windows into a tab
 - Added support for macOS 27.3
