@@ -5,11 +5,11 @@
     <link>https://github.com/winddpan/Tangrid</link>
     <description>Tangrid Updates</description>
     <item>
-      <title>Version 1.9.1</title>
+      <title>Version 1.9.2</title>
       <sparkle:releaseNotesLink xml:lang="en">https://raw.githubusercontent.com/winddpan/Tangrid/refs/heads/main/CHANGELOG.md</sparkle:releaseNotesLink>
       <sparkle:releaseNotesLink xml:lang="zh-CN">https://raw.githubusercontent.com/winddpan/Tangrid/refs/heads/main/CHANGELOG-CN.md</sparkle:releaseNotesLink>
-      <pubDate>Mon, 21 Dec 2026 17:43:45 +0800</pubDate>
-      <enclosure url="https://github.com/winddpan/Tangrid/releases/download/1.9.1/tangrid-1.9.1.zip" sparkle:version="1.9.1" sparkle:shortVersionString="1.9.1" length="22697156" sparkle:edSignature="jjgTCH82OQyQMrh5+1x0YxnVRc5T4JyLkp/YDJ+HNxdEoPT9qM8PMwycv7u7sGZMlqKREixPIm/9RXXwe4+2DQ==" type="application/octet-stream" />
+      <pubDate>Sat, 26 Dec 2026 14:19:01 +0800</pubDate>
+      <enclosure url="https://github.com/winddpan/Tangrid/releases/download/1.9.2/tangrid-1.9.2.zip" sparkle:version="1.9.2" sparkle:shortVersionString="1.9.2" length="23139949" sparkle:edSignature="BJIVz+bW6zYKaO2J1YrsuWI7y6uZf5gwf968wClbT6PD1T7PIqjj2EIFne/m0JLqfd8SJQEnJANDTacUGNiJBg==" type="application/octet-stream" />
       <sparkle:criticalUpdate sparkle:version="1.6.10" />
     </item>
   </channel>

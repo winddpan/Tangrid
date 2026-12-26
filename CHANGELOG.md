@@ -1,3 +1,8 @@
+### v1.9.2 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 26, 2026</span></small>
+- Optimized memory usage
+- Added a toggle for Dock Preview: "Live preview selected window"
+- Fixed some reported bugs
+
 ### v1.9.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 21, 2026</span></small>
 - Optimize window move and resize performance for Snap assistant tab groups
 - Optimize the window resize animation in Auto Flow mode

@@ -1,3 +1,8 @@
+### v1.9.2 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 26, 2026</span></small>
+- 优化内存占用
+- Dock预览增加实时预览选中窗口的开关
+- 修复一些反馈的bug
+
 ### v1.9.1 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 21, 2026</span></small>
 - 优化Flow模式窗口Resize动画
 - Dock预览新增过渡动效，可在设置里面关闭
