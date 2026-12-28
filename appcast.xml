@@ -10,7 +10,7 @@
       <sparkle:releaseNotesLink xml:lang="zh-CN">https://raw.githubusercontent.com/winddpan/Tangrid/refs/heads/main/CHANGELOG-CN.md</sparkle:releaseNotesLink>
       <pubDate>Sat, 26 Dec 2026 14:19:01 +0800</pubDate>
       <enclosure url="https://github.com/winddpan/Tangrid/releases/download/1.9.2/tangrid-1.9.2.zip" sparkle:version="1.9.2" sparkle:shortVersionString="1.9.2" length="23139949" sparkle:edSignature="BJIVz+bW6zYKaO2J1YrsuWI7y6uZf5gwf968wClbT6PD1T7PIqjj2EIFne/m0JLqfd8SJQEnJANDTacUGNiJBg==" type="application/octet-stream" />
-      <sparkle:criticalUpdate sparkle:version="1.9.2" />
+      <sparkle:criticalUpdate sparkle:version="1.6.10" />
     </item>
   </channel>
 </rss>
