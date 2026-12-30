@@ -1,3 +1,8 @@
+### v1.9.3 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 30, 2026</span></small>
+- 窗口切换器/Dock预览的原始窗口预览现在支持动态预览了
+- 修了若干闪退问题
+- 修复一些反馈的bug
+
 ### v1.9.2 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 26, 2026</span></small>
 - 优化内存占用
 - Dock预览增加实时预览选中窗口的开关

@@ -1,3 +1,8 @@
+### v1.9.3 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 30, 2026</span></small>
+- Original window preview now supports live preview
+- Fixed several crash issues
+- Fixed some reported bugs
+
 ### v1.9.2 <small><span style="display: inline-block; margin-left: 1em; opacity: 0.55;">December 26, 2026</span></small>
 - Optimized memory usage
 - Added a toggle for Dock Preview: "Live preview selected window"
